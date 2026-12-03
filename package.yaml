@@ -25,7 +25,7 @@ devDependencies:
   '@typespec/http': 1.6.0
   '@typespec/json-schema': 1.6.0
   '@typespec/openapi': 1.6.0
-  '@typespec/openapi3': 1.6.0
+  '@typespec/openapi3': 1.16.0
   '@typespec/rest': 0.76.0
   '@typespec/versioning': ^0.76.0
   eslint: 9.39.1
